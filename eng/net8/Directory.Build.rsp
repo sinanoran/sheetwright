@@ -1,0 +1,2 @@
+-p:TargetFrameworks=net8.0
+-p:LangVersion=12

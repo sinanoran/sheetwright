@@ -63,3 +63,6 @@ desktop.ini
 ##
 _sync/
 _to_delete/
+
+# Offline NuGet feed for the .NET 8 build (eng/net8/README.md)
+eng/net8/feed/
